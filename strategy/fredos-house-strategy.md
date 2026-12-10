@@ -231,6 +231,34 @@ Use the brief's identity: deep navy, gold, serif titles, clean geometry. The ani
 
 ---
 
+## 8c. The two websites
+
+The brief's thesis "this is an institution, not a personal brand" decides the split. **FredosHouse.com is the institution; AlfredAdarkwah.com is the person.** That also settles where personal life content belongs.
+
+| | **FredosHouse.com**: the institution | **AlfredAdarkwah.com**: the person |
+|---|---|---|
+| **Purpose** | Where people go to *use* the House's judgment | Where people go to *know* the founder |
+| **Voice** | "We," institutional, navy and gold | "I," personal and warm |
+| **Home page** | The one-sentence version, Nyansa, the four convictions | Who Alfred is, in a line, with a photo |
+| **Main content** | Fredo's Letters (archive and sign-up), frameworks, animated pieces, living case studies | Bio and career timeline, personal essays (faith, rest, family, "learning late"), speaking, press |
+| **Commercial** | The trust ladder: gatherings, Enterprise Value Review, forward deployed deployments, advisory. Later, Fredo Capital | Booking for speaking or podcasts; everything else points to the House |
+| **Must work without Alfred?** | **Yes.** It passes falsification clause #2 | No, and it isn't meant to |
+| **Main call to action** | Read a Letter / request an Enterprise Value Review | "Read my work at Fredo's House" |
+
+### How they connect
+- AlfredAdarkwah.com describes Alfred as *founder of Fredo's House* and sends readers there.
+- FredosHouse.com has a small "Founder" page that links back to the personal site.
+- The Letters live on FredosHouse.com (beehiiv can use a custom domain, e.g. `letters.fredoshouse.com`).
+- Deeply personal pieces (faith, family) go on AlfredAdarkwah.com. Letters about lessons from life go on the House site.
+
+### Fredo Capital
+Don't give it a site yet ("no fund until the House has earned it"). When it's time, start with one quiet page on FredosHouse.com, then a separate domain once there is real capital and partners.
+
+### What happens to the offer page
+The forward deployed operator page becomes a section of FredosHouse.com (e.g. `/practice` or `/deployments`), rebuilt in the brief's identity.
+
+---
+
 ## 9. Assets built in this session
 
 | Asset | Where |
