@@ -182,7 +182,7 @@ The kit is in `outreach/first-10-founders.md`: four message versions, one follow
 
 | Idea | Verdict | Why |
 |---|---|---|
-| Faceless YouTube channel for ad revenue | **Drop** | "Never monetize attention. Monetize transformation." |
+| Faceless YouTube channel for ad revenue | **Drop** (animation kept, see 8b) | "Never monetize attention. Monetize transformation." |
 | A separate newsletter built to sell | **Drop** | Selling Letters gives away the moat ("25 years of Letters") and earns money from attention |
 | Ops Health Score as a public app | **Park until years 5–8** | "No public AI product… until the House has earned it." Use it as an internal tool inside the Enterprise Value Review |
 | AI COO assistant | **Park until years 5–8** | "Don't build the intelligence layer before the first stone." The archive and knowledge graph are the eventual asset |
@@ -190,6 +190,44 @@ The kit is in `outreach/first-10-founders.md`: four message versions, one follow
 
 ### On staffing
 Staff can take on production work (formatting, scheduling, research help, editing) so that the House runs without the founder in the room, which is falsification clause #2. Write the processes down first (Notion checklists), hire one role at a time, and pay per piece until people prove themselves. The *judgment* (the Letters' thinking, client relationships) stays with the founder.
+
+---
+
+## 8b. Animation as the storytelling medium
+
+**Decision:** use animation as the House's way of telling its stories.
+
+**Why it fits:** it builds on the founder's background (pitching animation to HBO, the *Iyanu* connection), and it makes judgment *visible*. Frameworks, equations and ladders are abstract in text and clear in motion.
+
+**The line to hold (from the brief):** animation is a *format of the Letters*, not a separate channel chasing views. Each animated piece carries a framework or a living case study. That separates it from the faceless-YouTube idea, which was dropped because it earned money from attention.
+
+### Formats
+| Format | What it is | Source |
+|---|---|---|
+| **Animated frameworks** | 30–90 seconds explaining one idea (the House equation, the trust ladder, "growth is not value") | A Letter → Framework |
+| **Animated living case studies** | 2–4 minutes on a founder's key decision, told as a story | A conversation → Letter |
+| **Letter companions** | A short animated version of the main lesson in each Letter | Each Letter |
+| **Signature series** | Recurring characters or a recurring visual world for the House (longer term) | The archive |
+
+### Rhythm (in line with "years 1–3: the Letters")
+- The Letter stays the main piece. Make about **one animated piece a month**, each drawn from a Letter.
+- Put it at the top of the Letter, then post it to LinkedIn, YouTube and Instagram as *distribution*, not as the product.
+- Every piece goes into the archive, tagged by framework.
+
+### Look
+Use the brief's identity: deep navy, gold, serif titles, clean geometry. The animation should feel calm and considered, matching "speed is overrated."
+
+### Production
+- **Founder keeps:** the idea, the script, and final approval (the judgment).
+- **Staff:** a freelance motion designer or animator; later a storyboard artist or illustrator.
+- **Rough cost:** a few hundred dollars for a simple 30–60 second motion-graphics piece, and several thousand or more for character animation. Start with motion graphics.
+- **Tools:** After Effects, Cavalry, Rive or Jitter for motion graphics; Lottie for the web. Use AI tools only to help make pieces, never to replace the thinking.
+- **Workflow:** Letter → 60-second script → storyboard → animatic → final → captions → archive.
+
+### First three pieces to make
+1. The House equation: how wisdom becomes legacy.
+2. The trust ladder: from reading a Letter to building together.
+3. "Growth is not value," the first conviction.
 
 ---
 
