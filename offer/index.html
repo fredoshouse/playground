@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forward deployed operators</title>
+<meta name="claude:search" content="A one-page offer for an operations studio that embeds operators inside growing companies. It shows the deployment as a transit-style route from embed to build to hand-off to advise, compares the model with a fractional COO, lists engagements and pricing ranges, and answers common questions. Deep green and white with a lime and coral accent, like a transit map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE confident studio offer for founders, calm and direct
+   IDEA a transit line map: the deployment is a route with four stations
+   PICTURE the deployment line drawn large, weeks as ticks, a token travelling the route
+   COLOUR deep green #00463c ground up top, lime-white #e6f5c8 line, coral #ff6f59 accent; white below
+   TYPE Inter Tight 700/800 display + Inter text
+   LAYOUT title across the top, route full width beneath; phone stacks the route vertically */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08130f);--ink:light-dark(#0d1f1a,#e8f0ec);--mute:light-dark(#4a5d57,#9fb3ac);--line:light-dark(#d6e2dd,#1f3530);--panel:light-dark(#f2f7f4,#0f1f1a);--green:#00463c;--deep:light-dark(#00463c,#032a24);--lime:#e6f5c8;--coral:#ff6f59;--accent:light-dark(#00463c,#bfe6a0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,56px);font-weight:800}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:700;margin-bottom:14px}
+h3{font-size:20px;font-weight:700;margin-bottom:6px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.top{background:var(--deep);color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:18px max(5vw,16px);background:var(--deep);color:#fff}
+nav .brand{font:700 18px "Inter Tight",Inter,sans-serif;text-decoration:none}
+nav .links{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}
+nav .links a{text-decoration:none;opacity:.85}
+nav .links a:hover,nav .links a:focus-visible{opacity:1;text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end;padding-bottom:8px}
+.hero p.lede{font-size:18px;color:var(--lime);max-width:34em;margin:16px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent}
+.btn.primary{background:var(--coral);color:#1a0b07}
+.btn.ghost{border-color:rgba(230,245,200,.5);color:#fff}
+.btn:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.fig{position:relative;min-height:230px;margin-top:20px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font-family:Inter,system-ui,sans-serif}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:0 24px;border-top:1px solid rgba(230,245,200,.25);margin-top:8px}
+.figs div{padding:16px 16px 4px 0}
+.figs b{display:block;font:700 clamp(22px,2.4vw,28px) "Inter Tight",sans-serif;color:var(--lime)}
+.figs span{font-size:14px;color:rgba(255,255,255,.75)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:start}
+.lead{font-size:18px;color:var(--mute)}
+ul.signs{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ul.signs li{padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+ul.signs li b{color:var(--accent)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mute)}
+td:first-child{font-weight:600;width:22%}
+td.us{background:color-mix(in srgb,var(--lime) 35%,transparent)}
+:root[data-theme=dark] td.us{background:rgba(191,230,160,.08)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) td.us{background:rgba(191,230,160,.08)}}
+.phases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.phase{border-top:6px solid var(--accent);padding-top:14px}
+.phase:nth-child(4){border-color:var(--coral)}
+.phase .wk{font-size:14px;color:var(--mute);font-weight:600;white-space:nowrap}
+.phase ul{padding-left:18px;margin:8px 0 0;color:var(--mute);font-size:15px}
+.phase li{margin-bottom:4px}
+.builds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.builds div{padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.builds p{color:var(--mute);font-size:15px;margin:0}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px;align-items:stretch}
+.tier{display:flex;flex-direction:column;padding:22px;border:1px solid var(--line);border-radius:14px}
+.tier.main{background:var(--deep);color:#fff;border-color:var(--deep)}
+.tier .price{font:700 28px "Inter Tight",sans-serif;margin:6px 0 2px;white-space:nowrap}
+.tier .term{font-size:14px;color:var(--mute);margin-bottom:12px}
+.tier.main .term{color:var(--lime)}
+.tier ul{padding-left:18px;margin:0;font-size:15px}
+.tier li{margin-bottom:6px}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;padding:14px 0;min-height:44px;list-style-position:outside}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+details p{color:var(--mute);max-width:46em}
+.close{background:var(--deep);color:#fff}
+.close .lede{color:var(--lime);font-size:18px;max-width:36em;margin:12px 0 22px}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:900px){.phases{grid-template-columns:repeat(2,minmax(0,1fr))}.builds,.tiers{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.hero,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.phases{grid-template-columns:minmax(0,1fr)}.fig{min-height:340px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;width:auto}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;color:var(--mute);font-weight:500}}
+@media(prefers-reduced-motion:reduce){.token{display:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <a class="brand" href="#top">Fredo's House</a>
+  <div class="links"><a href="#model">The model</a><a href="#deployment">Deployment</a><a href="#engage">Engagements</a><a href="#faq">FAQ</a></div>
+</nav>
+
+<header class="top band" id="top" style="padding-top:28px">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <h1>Forward deployed operators</h1>
+        <p class="lede">We embed inside your company, build the systems your growth needs, and leave you running better than we found you.</p>
+      </div>
+      <div class="cta"><a class="btn primary" href="#engage">Start with an Ops Audit</a><a class="btn ghost" href="#deployment">See how a deployment runs</a></div>
+    </div>
+    <div class="fig" id="route" role="img" aria-label="A deployment route with four stations: Embed in weeks 1 to 2, Build in weeks 3 to 8, Hand off in weeks 9 to 12, then Advise ongoing."><svg id="routeSvg"></svg></div>
+    <div class="figs">
+      <div><b>3–6 months</b><span>Typical deployment</span></div>
+      <div><b>Inside your tools</b><span>Your Slack, your meetings, your data</span></div>
+      <div><b>Systems, not slides</b><span>Everything we build stays with you</span></div>
+      <div><b>Built to hand off</b><span>Your team runs it when we step back</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="model">
+  <div class="wrap two">
+    <div>
+      <h2>Most founders don't have a growth problem. They have an operations problem.</h2>
+      <p class="lead">Revenue climbs and the business gets harder to run. That isn't a vision problem. It's plumbing, and plumbing can be fixed by someone who gets in and does the work.</p>
+    </div>
+    <ul class="signs">
+      <li><b>You are the bottleneck.</b> Every decision, approval and fire routes through you.</li>
+      <li><b>Things fall through the cracks.</b> Not because people don't care, but because nobody owns the system.</li>
+      <li><b>The numbers live in someone's head.</b> No single view of cash, pipeline and delivery.</li>
+      <li><b>You just raised or just grew.</b> The way you worked at 5 people breaks at 15.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Embedded, not advising from the sidelines</h2>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th></th><th>Typical consultant or fractional COO</th><th>Forward deployed operator</th></tr></thead>
+        <tbody>
+          <tr><td>Where we work</td><td>Outside, in check-in calls</td><td class="us">Inside your Slack, meetings and tools</td></tr>
+          <tr><td>What you get</td><td>Recommendations and hours</td><td class="us">Working systems, dashboards and automations</td></tr>
+          <tr><td>AI and tooling</td><td>An optional extra</td><td class="us">Built into how your operations run</td></tr>
+          <tr><td>How it ends</td><td>Open-ended</td><td class="us">A planned hand-off to your team, then advisory</td></tr>
+          <tr><td>Incentives</td><td>Paid for time</td><td class="us">Cash plus optional equity, so we win when you do</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="deployment" style="background:var(--panel)">
+  <div class="wrap">
+    <h2>How a deployment runs</h2>
+    <p class="lead">Four stations, one route. We operate until it runs without us, then we advise.</p>
+    <div class="phases">
+      <div class="phase"><span class="wk">Weeks 1–2</span><h3>Embed</h3><p>We join your tools and meetings and map how work really moves.</p><ul><li>Ops Health Score across finance, people, process and metrics</li><li>Bottleneck map and priority list</li><li>90-day deployment plan you sign off</li></ul></div>
+      <div class="phase"><span class="wk">Weeks 3–8</span><h3>Build</h3><p>We build and run the systems alongside your team.</p><ul><li>Weekly operating rhythm and scorecard</li><li>Dashboards for cash, pipeline and delivery</li><li>Process playbooks and AI automations</li></ul></div>
+      <div class="phase"><span class="wk">Weeks 9–12+</span><h3>Hand off</h3><p>We train the person who will own it and step back.</p><ul><li>Hire or train your ops lead</li><li>Documented operating system in Notion</li><li>Two weeks of shadowing in reverse</li></ul></div>
+      <div class="phase"><span class="wk">Ongoing</span><h3>Advise</h3><p>A lighter seat to keep the system sharp as you scale.</p><ul><li>Monthly operating review</li><li>On-call for big decisions and hires</li><li>Quarterly system tune-up</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>What we build inside your company</h2>
+    <div class="builds">
+      <div><h3>Operating rhythm</h3><p>The weekly meeting, scorecard and priorities that keep everyone pointed the same way.</p></div>
+      <div><h3>Financial operations</h3><p>Cash visibility, budgeting cadence and clean handoffs to your bookkeeper or CFO.</p></div>
+      <div><h3>People and hiring</h3><p>Org design, role scorecards and an onboarding path so new hires ramp fast.</p></div>
+      <div><h3>Project delivery</h3><p>One place where work is planned, owned and tracked, from client promise to delivery.</p></div>
+      <div><h3>AI and automation</h3><p>Assistants and workflows that take repetitive work off your team's plate.</p></div>
+      <div><h3>Your operating system</h3><p>Every playbook and template, documented in Notion and owned by you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="engage" style="background:var(--panel)">
+  <div class="wrap">
+    <h2>Engagements</h2>
+    <p class="lead">For VC-backed companies and founders doing roughly $500K to $5M who need operations to catch up with growth.</p>
+    <div class="tiers">
+      <div class="tier"><h3>Ops Audit</h3><div class="price">$2.5K–$7.5K</div><div class="term">About 2 weeks</div><ul><li>Ops Health Score and bottleneck map</li><li>Prioritized 90-day roadmap</li><li>Fee credited toward a deployment</li></ul></div>
+      <div class="tier main"><h3>Deployment</h3><div class="price">$15K–$30K / mo</div><div class="term">3–6 months, optional equity</div><ul><li>An operator embedded in your team</li><li>Embed, build and hand off</li><li>Systems, dashboards and automations you keep</li></ul></div>
+      <div class="tier"><h3>Advisory</h3><div class="price">$3K–$8K / mo</div><div class="term">After a deployment</div><ul><li>Monthly operating review</li><li>On-call for key decisions</li><li>Quarterly system tune-up</li></ul></div>
+    </div>
+    <p class="note">Ranges depend on company stage and scope. Equity or revenue-share structures are available for the right fit.</p>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap two">
+    <div><h2>Questions founders ask</h2><p class="lead">If yours isn't here, ask it on the intro call.</p></div>
+    <div>
+      <details><summary>How is this different from hiring a COO?</summary><p>A full-time COO is a big, slow hire, often before you know what the role needs. A deployment builds the systems first, then helps you hire or train the right person to run them.</p></details>
+      <details><summary>How much of our time does it take?</summary><p>About an hour a week from the founder during the build, plus the meetings you already hold. We do the heavy lifting.</p></details>
+      <details><summary>Do we need to be technical for the AI work?</summary><p>No. We pick, set up and document the tools, and train your team on them.</p></details>
+      <details><summary>Why would you take equity?</summary><p>It aligns us with your long-term outcome. It's optional, and cash-only engagements are fine.</p></details>
+      <details><summary>What happens when the deployment ends?</summary><p>Your team owns every system, playbook and dashboard. Many clients move to the lighter advisory seat.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="close band">
+  <div class="wrap">
+    <h2>Ready to stop being the bottleneck?</h2>
+    <p class="lede">Start with an Ops Audit. In two weeks you'll know exactly what's breaking and what to build first.</p>
+    <div class="cta"><a class="btn primary" href="https://fredoshouse.beehiiv.com/">Get in touch through Fredo's Letters</a></div>
+  </div>
+</section>
+
+<footer><span>Fredo's House · Forward deployed operators</span><span>Field notes every other week in <a href="https://fredoshouse.beehiiv.com/">Fredo's Letters</a></span></footer>
+
+<script>
+{
+const s=document.getElementById('routeSvg');
+const st=[{n:'Embed',w:'Weeks 1–2',a:0,b:2},{n:'Build',w:'Weeks 3–8',a:2,b:8},{n:'Hand off',w:'Weeks 9–12',a:8,b:12},{n:'Advise',w:'Ongoing',a:12,b:16}];
+const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+  const vert=W<520;let o='';
+  const lime='#e6f5c8',coral='#ff6f59',dim='rgba(230,245,200,.35)';
+  if(!vert){
+    const L=40,R=W-40,y=H*0.5,x=t=>L+(R-L)*t/16;
+    o+=`<line x1="${L}" y1="${y}" x2="${x(12)}" y2="${y}" stroke="${lime}" stroke-width="14" stroke-linecap="round"/>`;
+    o+=`<line x1="${x(12)}" y1="${y}" x2="${R}" y2="${y}" stroke="${lime}" stroke-width="14" stroke-linecap="round" stroke-dasharray="2 22"/>`;
+    for(let k=0;k<=12;k++){const xx=x(k);if(W<760&&k%2)continue;o+=`<line x1="${xx}" y1="${y+16}" x2="${xx}" y2="${y+24}" stroke="${dim}" stroke-width="2"/><text x="${xx}" y="${y+42}" fill="${dim}" font-size="13" text-anchor="middle">${k===0?'Wk 0':k}</text>`}
+    st.forEach((p,i)=>{const cx=x(p.a+(p.b-p.a)/2),sx=x(p.a);const c=i===3?coral:lime;
+      o+=`<circle cx="${sx}" cy="${y}" r="15" fill="#00463c" stroke="${c}" stroke-width="6"/>`;
+      o+=`<text x="${cx}" y="${y-58}" fill="#fff" font-size="${W<760?18:22}" font-weight="700" text-anchor="middle" font-family="Inter Tight,Inter,sans-serif">${p.n}</text><text x="${cx}" y="${y-34}" fill="${lime}" font-size="14" text-anchor="middle">${p.w}</text>`;});
+    o+=`<circle cx="${R}" cy="${y}" r="15" fill="#00463c" stroke="${coral}" stroke-width="6"/>`;
+    if(!reduce)o+=`<circle class="token" r="8" cy="${y}" fill="${coral}"><animate attributeName="cx" values="${L};${x(12)};${x(12)}" keyTimes="0;0.85;1" dur="6s" repeatCount="indefinite"/></circle>`;
+  }else{
+    const T=24,B=H-24,xl=36,Y=[0,1,2,3].map(i=>T+(B-T-40)*i/3),y=t=>t>=12?Y[3]:Y[st.findIndex(q=>q.a===t)];
+    o+=`<line x1="${xl}" y1="${T}" x2="${xl}" y2="${y(12)}" stroke="${lime}" stroke-width="12" stroke-linecap="round"/>`;
+    o+=`<line x1="${xl}" y1="${y(12)}" x2="${xl}" y2="${B+8}" stroke="${lime}" stroke-width="12" stroke-linecap="round" stroke-dasharray="2 18"/>`;
+    st.forEach((p,i)=>{const sy=y(p.a),c=i===3?coral:lime;
+      o+=`<circle cx="${xl}" cy="${sy}" r="13" fill="#00463c" stroke="${c}" stroke-width="5"/>`;
+      o+=`<text x="${xl+30}" y="${sy+6}" fill="#fff" font-size="19" font-weight="700" font-family="Inter Tight,Inter,sans-serif">${p.n}</text><text x="${xl+30}" y="${sy+28}" fill="${lime}" font-size="14">${p.w}</text>`;});
+    if(!reduce)o+=`<circle class="token" r="7" cx="${xl}" fill="${coral}"><animate attributeName="cy" values="${T};${y(12)};${y(12)}" keyTimes="0;0.85;1" dur="6s" repeatCount="indefinite"/></circle>`;
+  }
+  s.innerHTML=o;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body>
+</html>
